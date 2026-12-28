@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# IDE configuration
+.vscode/
+.idea/
+.theia/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Archives
+*.zip
